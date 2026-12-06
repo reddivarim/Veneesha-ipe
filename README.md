@@ -17,7 +17,11 @@ Tap a name to open the PDF.
 
 - none yet
 
-**PARENT ONLY**
+**Reports**
+
+- [Week3 Results](3_Week3/Report_Week3_Results.pdf) (1p)
+
+**Parent only**
 
 - [Labelled Diagrams](3_Week3/PARENT_ONLY_Labelled_Diagrams.pdf) (1p)
 - [Short Key Fri 11Dec](3_Week3/PARENT_ONLY_Short_Key_Fri_11Dec.pdf) (2p)
@@ -46,7 +50,11 @@ Tap a name to open the PDF.
 - [Maths 6Dec](2_Week2/Test_Maths_6Dec.pdf) (1p)
 - [Physics 6Dec](2_Week2/Test_Physics_6Dec.pdf) (1p)
 
-**PARENT ONLY**
+**Reports**
+
+- [Week2 Results](2_Week2/Report_Week2_Results.pdf) (1p)
+
+**Parent only**
 
 - [Evening Checks](2_Week2/PARENT_ONLY_Evening_Checks.pdf) (6p)
 - [Full Lists Reference](2_Week2/PARENT_ONLY_Full_Lists_Reference.pdf) (15p)
@@ -70,22 +78,23 @@ Tap a name to open the PDF.
 - [Chemistry 29Nov](1_Week1/Test_Chemistry_29Nov.pdf) (1p)
 - [Physics 28Nov](1_Week1/Test_Physics_28Nov.pdf) (1p)
 
-**PARENT ONLY**
+**Reports**
+
+- [Week1 Results](1_Week1/Report_Week1_Results.pdf) (1p)
+
+**Parent only**
 
 - [Week1 Answer Key](1_Week1/PARENT_ONLY_Week1_Answer_Key.pdf) (3p)
 
-## Reports and guides
+## Guides and other reports
 
-**Her results**
+**Her results (all tests)**
 
 - [Results Report](4_Reports/Her_Results_Report.pdf) (1p)
 
-**PARENT ONLY**
+**Parent only**
 
 - [Maths 6Dec Corrected](4_Reports/PARENT_ONLY_Maths_6Dec_Corrected.pdf) (2p)
-
-**PARENT ONLY guides**
-
 - [Book Errors For Teacher](5_Guides/PARENT_ONLY_Book_Errors_For_Teacher.pdf) (1p)
 - [Lecturer Guide](5_Guides/PARENT_ONLY_Lecturer_Guide.pdf) (2p)
 - [Smart Study Guide](5_Guides/PARENT_ONLY_Smart_Study_Guide.pdf) (6p)
