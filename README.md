@@ -8,6 +8,7 @@ Tap a name to open the PDF.
 
 - [Blank Diagram Page](3_Week3/Her_Blank_Diagram_Page.pdf) (1p)
 - [Chemistry FIX Sheet (Wed 9 Dec, 30 min)](3_Week3/Her_Chemistry_FIX_Sheet_Wed9Dec.pdf) (1p)
+- [Sun 13 Dec afternoon: Physics PACE extras, questions + answers (90 min)](3_Week3/Her_Sun13Dec_Physics_PACE_Extras_WithAnswers.pdf) (2p)
 - [Week3 Book](3_Week3/Her_Week3_Book.pdf) (23p)
 
 **Flashcards**
