@@ -2,11 +2,12 @@
 
 Tap a name to open the PDF.
 
-## Week 3 (7 to 13 Dec)
+## Week 3 (Tue 8 to Mon 14 Dec)
 
 **Her copy**
 
 - [Blank Diagram Page](3_Week3/Her_Blank_Diagram_Page.pdf) (1p)
+- [Chemistry FIX Sheet (Wed 9 Dec, 30 min)](3_Week3/Her_Chemistry_FIX_Sheet_Wed9Dec.pdf) (1p)
 - [Week3 Book](3_Week3/Her_Week3_Book.pdf) (23p)
 
 **Flashcards**
@@ -25,7 +26,7 @@ Tap a name to open the PDF.
 
 - [Labelled Diagrams](3_Week3/PARENT_ONLY_Labelled_Diagrams.pdf) (1p)
 - [Short Key Fri 11Dec](3_Week3/PARENT_ONLY_Short_Key_Fri_11Dec.pdf) (2p)
-- [Short Key Mon 7Dec](3_Week3/PARENT_ONLY_Short_Key_Mon_7Dec.pdf) (1p)
+- [Short Key Mon (sheet now Mon 14 Dec)](3_Week3/PARENT_ONLY_Short_Key_Mon_7Dec.pdf) (1p)
 - [Short Key Sat 12Dec](3_Week3/PARENT_ONLY_Short_Key_Sat_12Dec.pdf) (3p)
 - [Short Key Thu 10Dec](3_Week3/PARENT_ONLY_Short_Key_Thu_10Dec.pdf) (2p)
 - [Short Key Tue 8Dec](3_Week3/PARENT_ONLY_Short_Key_Tue_8Dec.pdf) (2p)
@@ -52,7 +53,7 @@ Tap a name to open the PDF.
 
 **Reports**
 
-- [Week2 Results](2_Week2/Report_Week2_Results.pdf) (1p)
+- [Week2 Results](2_Week2/Report_Week2_Results.pdf) (2p)
 
 **Parent only**
 
@@ -90,7 +91,7 @@ Tap a name to open the PDF.
 
 **Her results (all tests)**
 
-- [Results Report](4_Reports/Her_Results_Report.pdf) (1p)
+- [Results Report](4_Reports/Her_Results_Report.pdf) (2p)
 
 **Parent only**
 
@@ -98,3 +99,4 @@ Tap a name to open the PDF.
 - [Book Errors For Teacher](5_Guides/PARENT_ONLY_Book_Errors_For_Teacher.pdf) (1p)
 - [Lecturer Guide](5_Guides/PARENT_ONLY_Lecturer_Guide.pdf) (2p)
 - [Smart Study Guide](5_Guides/PARENT_ONLY_Smart_Study_Guide.pdf) (6p)
+
