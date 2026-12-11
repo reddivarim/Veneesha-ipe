@@ -2,6 +2,12 @@
 
 Tap a name to open the PDF.
 
+## Exam revision (Fri 11 to Thu 24 Dec)
+
+**Her copy**
+
+- [Physics revision, 10 sessions Fri 11 to Wed 16 Dec (exam Thu 17 Dec)](3b_ExamRevision_Dec/Her_Physics_Revision_Fri11-Wed16Dec.pdf) (11p)
+
 ## Week 3 (Tue 8 to Mon 14 Dec)
 
 **Her copy**
