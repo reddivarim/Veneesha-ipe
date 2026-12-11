@@ -8,15 +8,18 @@ Tap a name to open the PDF.
 
 - [Physics revision, 10 sessions Fri 11 to Wed 16 Dec (exam Thu 17 Dec)](3b_ExamRevision_Dec/Her_Physics_Revision_Fri11-Wed16Dec.pdf) (11p)
 - [Maths 1A Trig 8-mark answers, Sat 12 Dec 8:45 PM](3b_ExamRevision_Dec/Her_Maths1A_Trig_8Mark_Sat12Dec.pdf) (1p)
+- [Maths 1B revision book (Sun 13 to Wed 23 Dec)](3b_ExamRevision_Dec/Her_Maths1B_Revision_Sun13-Wed23Dec.pdf) (14p)
 
 **Flashcards**
 
 - [Physics flashcards (122 cards, SAY step)](3b_ExamRevision_Dec/Her_Physics_Flashcards_Fri11-Wed16Dec.pdf) (6p)
+- [Maths 1B flashcards (126 cards, SAY step)](3b_ExamRevision_Dec/Her_Maths1B_Flashcards_Sun13-Wed23Dec.pdf) (6p)
 
 **Parent only**
 
 - [Physics answers, full steps (BOOK or STANDARD marked)](3b_ExamRevision_Dec/PARENT_ONLY_Physics_Revision_Answers_Fri11-Wed16Dec.pdf) (13p)
 - [Maths 1A Trig 8-mark proofs, full steps](3b_ExamRevision_Dec/PARENT_ONLY_Maths1A_Trig_8Mark_Answers.pdf) (2p)
+- [Maths 1B answers, full steps (STANDARD, PRINT CHECK marked)](3b_ExamRevision_Dec/PARENT_ONLY_Maths1B_Revision_Answers.pdf) (11p)
 
 ## Week 3 (Tue 8 to Mon 14 Dec)
 
