@@ -7,6 +7,7 @@ Tap a name to open the PDF.
 **Her copy**
 
 - [Physics revision, 10 sessions Fri 11 to Wed 16 Dec (exam Thu 17 Dec)](3b_ExamRevision_Dec/Her_Physics_Revision_Fri11-Wed16Dec.pdf) (11p)
+- [Maths 1A Trig 8-mark answers, Sat 12 Dec 8:45 PM](3b_ExamRevision_Dec/Her_Maths1A_Trig_8Mark_Sat12Dec.pdf) (1p)
 
 **Flashcards**
 
@@ -15,6 +16,7 @@ Tap a name to open the PDF.
 **Parent only**
 
 - [Physics answers, full steps (BOOK or STANDARD marked)](3b_ExamRevision_Dec/PARENT_ONLY_Physics_Revision_Answers_Fri11-Wed16Dec.pdf) (13p)
+- [Maths 1A Trig 8-mark proofs, full steps](3b_ExamRevision_Dec/PARENT_ONLY_Maths1A_Trig_8Mark_Answers.pdf) (2p)
 
 ## Week 3 (Tue 8 to Mon 14 Dec)
 
